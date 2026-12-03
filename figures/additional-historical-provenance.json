@@ -1,0 +1,16 @@
+[
+  {
+    "path": "Figure_2_Top_LSOAs.png",
+    "archive_entry": "Portfolio/crime-loan-analysis/Part_A_figures/Figure_2_Top_LSOAs.png",
+    "source_sha256": "6aac9f03ee67d44cbd25f4833193407ad9df99f6ea6c259eda01a54b549713bb",
+    "published_sha256": "6aac9f03ee67d44cbd25f4833193407ad9df99f6ea6c259eda01a54b549713bb",
+    "bytes": 110581
+  },
+  {
+    "path": "Figure_3_Crime_Types.png",
+    "archive_entry": "Portfolio/crime-loan-analysis/Part_A_figures/Figure_3_Crime_Types.png",
+    "source_sha256": "036865eb258b1f20e2a3209454dd54a65194d5044248509b17f9d13d9d2edc0b",
+    "published_sha256": "036865eb258b1f20e2a3209454dd54a65194d5044248509b17f9d13d9d2edc0b",
+    "bytes": 66563
+  }
+]

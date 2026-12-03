@@ -29,3 +29,5 @@ To rerun the complete notebook, obtain the authorized original dataset separatel
 ## Provenance and limits
 
 `provenance.json` maps retained cells to the original notebook hash. Execution counts, outputs, cell identifiers and metadata were removed; original local files were preserved. The historical chart hash is recorded separately. Spark, NumPy, pandas, Matplotlib and IPython are dependencies, not original implementations. No upstream repository or original software-version lock was retained with the coursework. This repository does not claim ownership of the source dataset or grant a license to redistribute it.
+
+[Two additional historical aggregate charts](figures/README.md) preserve the original LSOA ranking and crime-type composition plots, with the same missing-data-provenance and no-rerun limitations.
