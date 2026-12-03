@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.tmp/
+crime_csv/
+*.zip
+.ipynb_checkpoints/
+Part_A_figures/
+spark-warehouse/

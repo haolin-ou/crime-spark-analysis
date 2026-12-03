@@ -1,0 +1,13 @@
+{
+  "scope": "Six synthetic rows; original notebook cleaning and SQL cells only, not original dataset or charts",
+  "spark_version": "4.3.0",
+  "passed": true,
+  "checks": [
+    "area totals",
+    "blank and null LSOA filtering",
+    "monthly total conservation",
+    "top LSOA and dominant type",
+    "deterministic month tie-breaking"
+  ],
+  "rows": 6
+}

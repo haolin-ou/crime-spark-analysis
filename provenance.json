@@ -1,0 +1,28 @@
+{
+  "original_notebook_sha256": "11ed55d46b7958bdaad78d297cf7d9ffc861e4e123157da961f651d520068202",
+  "original_cell_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "transformations": [
+    "Split using original cell order with shared initialization cell.",
+    "Removed original title containing student identifier.",
+    "Removed execution counts, outputs, cell IDs and metadata.",
+    "Preserved selected code and explanatory text."
+  ],
+  "raw_datasets_included": false,
+  "fresh_execution": false
+}
